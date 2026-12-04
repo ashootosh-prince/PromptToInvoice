@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+**/.next/
+out/
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Backend uploads
+backend/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
